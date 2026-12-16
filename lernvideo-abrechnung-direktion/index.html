@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abrechnung mit der Direktion – einfach erklärt</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="i-person" viewBox="0 0 64 64"><circle cx="32" cy="20" r="12" fill="currentColor"/><path d="M8 58c2-14 12-22 24-22s22 8 24 22z" fill="currentColor"/></symbol>
+    <symbol id="i-shop" viewBox="0 0 64 64"><path d="M6 24 12 8h40l6 16z" fill="currentColor"/><path d="M10 28h44v30H10z" fill="currentColor" opacity=".55"/><path d="M26 40h12v18H26z" fill="#fff"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 64 64"><path d="M32 4 4 20h56z" fill="currentColor"/><path d="M10 24h8v24h-8zM24 24h8v24h-8zM38 24h8v24h-8zM50 24h6v24h-6z" fill="currentColor" opacity=".6"/><path d="M4 52h56v8H4z" fill="currentColor"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="currentColor"/><text x="32" y="44" font-size="34" font-weight="900" font-family="Nunito" fill="#fff" text-anchor="middle">€</text></symbol>
+    <symbol id="i-doc" viewBox="0 0 64 64"><path d="M14 4h26l12 12v44H14z" fill="currentColor"/><path d="M22 28h20M22 38h20M22 48h12" stroke="#fff" stroke-width="5" stroke-linecap="round"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 64 64"><path d="M8 22h40l-10-10M56 42H16l10 10" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 64 64"><path d="M12 12l40 40M52 12 12 52" stroke="currentColor" stroke-width="10" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<div id="stage">
+  <div class="bg-grid"></div>
+  <div class="bg-blob" style="width:900px;height:900px;left:-300px;top:-380px;background:radial-gradient(closest-side,rgba(71,140,255,.20),transparent)"></div>
+  <div class="bg-blob" style="width:1000px;height:1000px;right:-380px;bottom:-460px;background:radial-gradient(closest-side,rgba(31,79,209,.16),transparent)"></div>
+  <div class="bg-blob" style="width:600px;height:600px;left:55%;top:30%;background:radial-gradient(closest-side,rgba(18,161,80,.08),transparent)"></div>
+
+  <!-- 1 · TITEL -->
+  <section class="slide">
+    <div class="title-wrap">
+      <div class="title-kicker" data-at="0.2" data-fx="left">Buchführung · Versicherungsagentur</div>
+      <div class="title-main" data-at="0.45" data-fx="up" data-dur="0.8">Abrechnung<br>mit der Direktion</div>
+      <div class="title-sub" data-at="1.1" data-fx="pop" data-pulse>Einfach erklärt</div>
+      <div class="title-meta" data-cue="1" data-fx="fade">Mit Beispielunternehmen <b class="hl-blue">Agentur Nordlicht</b></div>
+    </div>
+    <div class="title-art">
+      <div class="card" data-at="0.7" data-fx="pop" style="position:absolute;right:40px;top:0;width:330px;padding:34px;text-align:center">
+        <svg style="width:110px;height:110px;color:var(--navy)"><use href="#i-bank"/></svg>
+        <div style="font-size:34px;font-weight:900;color:var(--navy);margin-top:8px">Direktion</div>
+        <div style="font-size:22px;font-weight:800;color:var(--muted)">Versicherungsunternehmen</div>
+      </div>
+      <div class="card" data-at="1.0" data-fx="pop" style="position:absolute;left:0;top:320px;width:420px;padding:26px 30px">
+        <div style="text-align:center;font-size:26px;font-weight:900;color:var(--navy)">Ford. gg. Direktion</div>
+        <div class="mini-t" style="margin-top:10px"><div><span>SOLL</span><b class="hl-blue">1.200</b></div><div><span>HABEN</span><b class="hl-teal">1.200</b></div></div>
+      </div>
+      <div data-at="1.3" data-fx="pop" style="position:absolute;right:60px;top:540px;width:170px;height:170px;color:var(--green)"><svg style="width:170px;height:170px"><use href="#i-coin"/></svg></div>
+      <div class="card" data-at="1.5" data-fx="pop" style="position:absolute;left:60px;top:590px;padding:18px 28px;font-size:30px;font-weight:900;color:var(--navy)">Soll <span class="hl-muted" style="color:var(--muted);font-style:italic">an</span> Haben</div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 2 · WAS BEDEUTET -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">1</div><h2><small>Grundlagen</small>Was bedeutet Abrechnung mit der Direktion?</h2></div>
+    <div class="body">
+      <div class="flow">
+        <div class="node card" style="left:0" data-cue="2" data-fx="up"><div class="ico" style="background:var(--amber-l);color:#d98a00"><svg><use href="#i-person"/></svg></div><h3>Kunde</h3><p>zahlt Beiträge</p></div>
+        <div class="node card" style="left:690px;border:4px solid var(--blue)" data-cue="0" data-fx="pop"><div class="ico" style="background:var(--blue-l);color:var(--blue)"><svg><use href="#i-shop"/></svg></div><h3>Agentur Nordlicht</h3><p>vermittelt Versicherungen</p></div>
+        <div class="node card" style="right:0" data-cue="0" data-d="0.5" data-fx="pop"><div class="ico" style="background:#e6e9f3;color:var(--navy)"><svg><use href="#i-bank"/></svg></div><h3>Direktion</h3><p>= Versicherungsunternehmen</p></div>
+        <!-- Provision: Direktion -> Agentur -->
+        <div class="arrow rev" style="left:1065px;width:300px;top:180px;color:var(--green)">
+          <div class="shaft" style="background:var(--green)" data-cue="1" data-fx="drawx"></div><div class="tip" data-cue="1" data-d="0.5" data-fx="fade"></div>
+          <div class="lab up" data-cue="1" data-d="0.3" data-fx="fade">Provision</div>
+        </div>
+        <!-- Inkasso: Kunde -> Agentur -> Direktion -->
+        <div class="arrow" style="left:375px;width:300px;top:300px;color:#d98a00">
+          <div class="shaft" style="background:#e9a21a" data-cue="2" data-d="0.3" data-fx="drawx"></div><div class="tip" data-cue="2" data-d="0.8" data-fx="fade"></div>
+          <div class="lab down" data-cue="2" data-d="0.5" data-fx="fade">Beiträge (Inkasso)</div>
+        </div>
+        <div class="arrow" style="left:1065px;width:300px;top:300px;color:var(--navy)">
+          <div class="shaft" style="background:var(--navy)" data-cue="2" data-d="1.6" data-fx="drawx"></div><div class="tip" data-cue="2" data-d="2.1" data-fx="fade"></div>
+          <div class="lab down" data-cue="2" data-d="1.8" data-fx="fade">weiterleiten</div>
+        </div>
+      </div>
+      <div class="notes">
+        <div class="note card" data-cue="1" data-d="0.6" data-fx="up"><span class="badge b-ertrag">Provision</span><span>Lohn für die Vermittlung = <b class="hl-green">Ertrag der Agentur</b></span></div>
+        <div class="note card" data-cue="2" data-d="2.4" data-fx="up"><span class="badge b-red">Inkasso</span><span>Kassierte Beiträge <b class="hl-red">gehören der Direktion</b></span></div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 3 · KONTEN -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">2</div><h2><small>Kontenplan</small>Die wichtigsten Konten</h2></div>
+    <div class="body">
+      <div class="acc-row">
+        <div class="acc card" data-cue="0" data-d="0.4" data-fx="up"><span class="badge b-aktiv">Aktiv</span><h3>Bank</h3><p>Unser Guthaben auf dem Bankkonto</p></div>
+        <div class="acc card" data-cue="1" data-d="0.9" data-fx="up"><span class="badge b-aktiv">Aktiv</span><h3>Forderungen gegen Direktion</h3><p><b class="hl-blue">Die Direktion schuldet uns Geld</b></p></div>
+        <div class="acc card passiv" data-cue="2" data-fx="up"><span class="badge b-passiv">Passiv</span><h3>Verbindlich&shy;keiten gegenüber Direktion</h3><p><b class="hl-violet">Wir schulden der Direktion Geld</b></p></div>
+        <div class="acc card ertrag" data-cue="3" data-fx="up"><span class="badge b-ertrag">Ertrag</span><h3>Provisions&shy;erlöse</h3><p>Unser Verdienst – erhöht den Gewinn</p></div>
+        <div class="acc card aufwand" data-cue="3" data-d="0.9" data-fx="up"><span class="badge b-aufwand">Aufwand</span><h3>Provisions&shy;storno</h3><p>Zurückgeforderte Provision – senkt den Gewinn</p></div>
+      </div>
+      <div class="rules">
+        <div class="rule card" data-cue="4" data-fx="up"><h4>Aktivkonto</h4><div class="mini-t"><div><span>SOLL</span><b class="plus">+ Mehrung</b></div><div><span>HABEN</span><b class="minus">− Minderung</b></div></div></div>
+        <div class="rule card" data-cue="4" data-d="0.6" data-fx="up"><h4>Passivkonto</h4><div class="mini-t"><div><span>SOLL</span><b class="minus">− Minderung</b></div><div><span>HABEN</span><b class="plus">+ Mehrung</b></div></div></div>
+        <div class="rule card" data-cue="4" data-d="2.6" data-fx="up"><h4>Ertragskonto</h4><div class="mini-t"><div><span>SOLL</span><b class="dim">–</b></div><div><span>HABEN</span><b class="plus">Ertrag</b></div></div></div>
+        <div class="rule card" data-cue="4" data-d="3.2" data-fx="up"><h4>Aufwandskonto</h4><div class="mini-t"><div><span>SOLL</span><b class="minus">Aufwand</b></div><div><span>HABEN</span><b class="dim">–</b></div></div></div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 4 · BEISPIEL 1 -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">3</div><h2><small>Beispiel 1</small>Provision verdient</h2></div>
+    <div class="body">
+      <div class="scen card" data-cue="0" data-fx="up"><div class="ico" style="background:var(--green-l);color:var(--green)"><svg><use href="#i-doc"/></svg></div>
+        <span>Nordlicht vermittelt Verträge – die Direktion schreibt <b class="hl-green">Provision</b> gut.</span><span class="big"><span data-count="1200">1.200</span> €</span></div>
+      <div class="bs card">
+        <div class="bs-title"><span><span class="tagno">1</span>Buchungssatz</span></div>
+        <div class="bs-grid">
+          <div class="bs-side bs-soll" data-cue="1" data-d="0.4" data-fx="left"><span class="bs-lab">SOLL</span><div class="bs-line"><span>Forderungen gg. Direktion</span><span class="amt"><span data-count="1200">1.200</span> €</span></div></div>
+          <div class="bs-an" data-cue="2" data-fx="pop">an</div>
+          <div class="bs-side bs-haben" data-cue="2" data-d="0.3" data-fx="right"><span class="bs-lab">HABEN</span><div class="bs-line"><span>Provisionserlöse</span><span class="amt"><span data-count="1200">1.200</span> €</span></div></div>
+        </div>
+      </div>
+      <div class="split">
+        <div class="why card"><table>
+          <tr data-cue="1" data-fx="fade"><th>Konto</th><th>Kontenart</th><th>Veränderung</th><th>Seite</th></tr>
+          <tr data-cue="1" data-d="0.8" data-fx="left"><td>Ford. gg. Direktion</td><td class="hl-blue">Aktivkonto</td><td class="plus">Zunahme ↑</td><td class="s hl-blue">Soll</td></tr>
+          <tr data-cue="2" data-d="0.4" data-fx="left"><td>Provisionserlöse</td><td class="hl-green">Ertragskonto</td><td class="plus">Ertrag entsteht</td><td class="s hl-teal">Haben</td></tr>
+        </table></div>
+        <div class="fx card">
+          <div class="fx-title" data-cue="3" data-fx="fade">Auswirkung</div>
+          <div class="fx-item good" data-cue="3" data-d="0.1" data-fx="up" data-pulse><span class="k">GuV</span><span>Gewinn <b class="hl-green">+1.200 €</b></span></div>
+          <div class="fx-item" data-cue="3" data-d="0.9" data-fx="up"><span class="k">Bilanz</span><span>Forderung <b class="hl-blue">+1.200 €</b> → Eigenkapital ↑</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 5 · BEISPIEL 2 -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">4</div><h2><small>Beispiel 2</small>Kunden zahlen Beiträge (Inkasso)</h2></div>
+    <div class="body">
+      <div class="scen card" data-cue="0" data-fx="up"><div class="ico" style="background:var(--amber-l);color:#d98a00"><svg><use href="#i-person"/></svg></div>
+        <span>Kunden überweisen ihre <b class="hl-amber">Versicherungsbeiträge</b> auf unser Bankkonto.</span><span class="big"><span data-count="6000">6.000</span> €</span></div>
+      <div class="bs card">
+        <div class="bs-title"><span><span class="tagno">2</span>Buchungssatz</span><span class="warn" data-cue="2" data-fx="pop"><i>!</i>Geld gehört der Direktion</span></div>
+        <div class="bs-grid">
+          <div class="bs-side bs-soll" data-cue="1" data-fx="left"><span class="bs-lab">SOLL</span><div class="bs-line"><span>Bank</span><span class="amt"><span data-count="6000">6.000</span> €</span></div></div>
+          <div class="bs-an" data-cue="2" data-d="0.5" data-fx="pop">an</div>
+          <div class="bs-side bs-haben" data-cue="2" data-d="1.6" data-fx="right"><span class="bs-lab">HABEN</span><div class="bs-line"><span style="font-size:34px">Verbindlichkeiten gg. Direktion</span><span class="amt"><span data-count="6000">6.000</span> €</span></div></div>
+        </div>
+      </div>
+      <div class="split">
+        <div class="why card"><table>
+          <tr data-cue="1" data-fx="fade"><th>Konto</th><th>Kontenart</th><th>Veränderung</th><th>Seite</th></tr>
+          <tr data-cue="1" data-d="0.4" data-fx="left"><td>Bank</td><td class="hl-blue">Aktivkonto</td><td class="plus">Zunahme ↑</td><td class="s hl-blue">Soll</td></tr>
+          <tr data-cue="2" data-d="1.8" data-fx="left"><td>Verbindl. gg. Direktion</td><td class="hl-violet">Passivkonto</td><td class="plus">Zunahme ↑</td><td class="s hl-teal">Haben</td></tr>
+        </table></div>
+        <div class="fx card">
+          <div class="fx-title" data-cue="3" data-fx="fade">Auswirkung</div>
+          <div class="fx-item zero" data-cue="3" data-d="0.1" data-fx="up" data-pulse><span class="k">GuV</span><span>Gewinn <b>± 0 €</b> – kein Ertrag!</span></div>
+          <div class="fx-item" data-cue="3" data-d="1.0" data-fx="up"><span class="k">Bilanz</span><span>Vermögen <b class="hl-blue">+6.000 €</b>, Schulden <b class="hl-violet">+6.000 €</b></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 6 · BEISPIEL 3 + 4 -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">5</div><h2><small>Beispiel 3 und 4</small>Verrechnung und Überweisung</h2></div>
+    <div class="body">
+      <div class="two" style="grid-template-columns:480px 1fr">
+        <div class="stack">
+          <div class="calc card" data-cue="0" data-fx="up">
+            <div class="fx-title" style="margin-bottom:6px">Abrechnung</div>
+            <div class="row"><span>Schuld an Direktion</span><b class="hl-violet">6.000 €</b></div>
+            <div class="row" data-cue="1" data-fx="left"><span>− Unsere Provision</span><b class="hl-blue">1.200 €</b></div>
+            <div class="row sum" data-cue="2" data-fx="left" data-pulse><span>= Überweisung</span><span><span data-count="4800">4.800</span> €</span></div>
+          </div>
+          <div class="fx card" data-cue="3" data-fx="up">
+            <div class="fx-title">Auswirkung</div>
+            <div class="fx-item zero"><span class="k">GuV</span><span>Gewinn <b>± 0 €</b></span></div>
+            <div class="fx-item"><span class="k">Bilanz</span><span>Aktiva ↓ · Passiva ↓</span></div>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="bs card compact" data-cue="1" data-fx="up">
+            <div class="bs-title"><span><span class="tagno">3</span>Verrechnung</span></div>
+            <div class="bs-grid">
+              <div class="bs-side bs-soll"><span class="bs-lab">SOLL</span><div class="bs-line"><span>Verbindl. gg. Direktion</span><span class="amt">1.200 €</span></div></div>
+              <div class="bs-an">an</div>
+              <div class="bs-side bs-haben" data-cue="1" data-d="1.4" data-fx="right"><span class="bs-lab">HABEN</span><div class="bs-line"><span>Ford. gg. Direktion</span><span class="amt">1.200 €</span></div></div>
+            </div>
+          </div>
+          <div class="bs card compact" data-cue="2" data-fx="up">
+            <div class="bs-title"><span><span class="tagno">4</span>Überweisung</span></div>
+            <div class="bs-grid">
+              <div class="bs-side bs-soll"><span class="bs-lab">SOLL</span><div class="bs-line"><span>Verbindl. gg. Direktion</span><span class="amt">4.800 €</span></div></div>
+              <div class="bs-an">an</div>
+              <div class="bs-side bs-haben" data-cue="2" data-d="1.2" data-fx="right"><span class="bs-lab">HABEN</span><div class="bs-line"><span>Bank</span><span class="amt">4.800 €</span></div></div>
+            </div>
+          </div>
+          <div class="why card" data-cue="3" data-d="0.3" data-fx="up" style="font-size:26px;font-weight:800;line-height:1.35">
+            Schulden sinken → <b class="hl-violet">Passivkonto im Soll</b>.<br>Forderung und Bank sinken → <b class="hl-blue">Aktivkonten im Haben</b>.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 7 · BEISPIEL 5 + 6 -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">6</div><h2><small>Beispiel 5 und 6</small>Neue Provision und Storno</h2></div>
+    <div class="body">
+      <div class="bs card compact" data-cue="0" data-fx="up">
+        <div class="bs-title"><span><span class="tagno">5</span>Weitere Provision</span><span class="hl-green">Gewinn +800 €</span></div>
+        <div class="bs-grid">
+          <div class="bs-side bs-soll"><span class="bs-lab">SOLL</span><div class="bs-line"><span>Ford. gg. Direktion</span><span class="amt">800 €</span></div></div>
+          <div class="bs-an">an</div>
+          <div class="bs-side bs-haben" data-cue="0" data-d="0.8" data-fx="right"><span class="bs-lab">HABEN</span><div class="bs-line"><span>Provisionserlöse</span><span class="amt">800 €</span></div></div>
+        </div>
+      </div>
+      <div class="two" style="margin-top:24px;grid-template-columns:520px 1fr">
+        <div class="calc card" data-cue="1" data-fx="up">
+          <div class="fx-title" style="margin-bottom:6px">Kunde kündigt früh</div>
+          <div class="row"><span>Forderung</span><b>800 €</b></div>
+          <div class="row" data-cue="1" data-d="1.6" data-fx="left"><span>− Storno</span><b class="hl-red">150 €</b></div>
+          <div class="row sum" data-cue="1" data-d="3.0" data-fx="left"><span>= Auszahlung</span><span><span data-count="650">650</span> €</span></div>
+        </div>
+        <div class="stack">
+          <div class="bs card compact" data-cue="2" data-fx="up">
+            <div class="bs-title"><span><span class="tagno">6</span>Zusammengesetzter Buchungssatz</span><span class="badge b-navy" data-cue="2" data-d="1.5" data-fx="pop">3 Konten</span></div>
+            <div class="bs-grid">
+              <div class="bs-side bs-soll"><span class="bs-lab">SOLL</span>
+                <div class="bs-line" style="font-size:31px"><span>Bank</span><span class="amt">650 €</span></div>
+                <div class="bs-line" style="font-size:31px"><span>Provisionsstorno</span><span class="amt" style="color:var(--red)">150 €</span></div></div>
+              <div class="bs-an">an</div>
+              <div class="bs-side bs-haben" data-cue="2" data-d="1.0" data-fx="right"><span class="bs-lab">HABEN</span><div class="bs-line" style="font-size:31px"><span>Ford. gg. Direktion</span><span class="amt">800 €</span></div></div>
+            </div>
+          </div>
+          <div class="check" data-cue="3" data-fx="pop" data-pulse>Soll 650 € + 150 € = 800 € = Haben ✓</div>
+          <div class="fx-item bad" data-cue="3" data-d="0.9" data-fx="up"><span class="k">GuV</span><span>Storno = Aufwand → Gewinn <b class="hl-red">−150 €</b></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 8 · T-KONTEN -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">7</div><h2><small>Alles auf einen Blick</small>Die T-Konten</h2></div>
+    <div class="body" style="top:188px">
+      <div class="tgrid">
+        <div class="tacc card" data-cue="0" data-fx="zoom">
+          <h4><span class="sl">S</span>Bank<span class="hl">H</span></h4>
+          <div class="tbody"><div class="hline" data-cue="0" data-d="0.2" data-fx="drawx"></div><div class="vline" data-cue="0" data-d="0.5" data-fx="drawy"></div>
+            <div class="tcol">
+              <div class="te" data-cue="1" data-fx="left"><span class="r">(2)</span><span>6.000</span></div>
+              <div class="te" data-cue="1" data-d="0.4" data-fx="left"><span class="r">(6)</span><span>650</span></div>
+              <div class="te sum" data-cue="1" data-d="1.2" data-fx="fade"><span></span><span>6.650</span></div>
+            </div>
+            <div class="tcol">
+              <div class="te" data-cue="1" data-d="0.8" data-fx="right"><span class="r">(4)</span><span>4.800</span></div>
+              <div class="te saldo" data-cue="1" data-d="1.0" data-fx="right"><span class="r" style="color:var(--green)">SB</span><span><span data-count="1850">1.850</span></span></div>
+              <div class="te sum" data-cue="1" data-d="1.2" data-fx="fade"><span></span><span>6.650</span></div>
+            </div>
+          </div>
+          <div class="tres g" data-cue="1" data-d="1.0" data-fx="pop" data-pulse>Endbestand 1.850 €</div>
+        </div>
+        <div class="tacc card" data-cue="0" data-d="0.3" data-fx="zoom">
+          <h4><span class="sl">S</span>Ford. gg. Direktion<span class="hl">H</span></h4>
+          <div class="tbody"><div class="hline" data-cue="0" data-d="0.5" data-fx="drawx"></div><div class="vline" data-cue="0" data-d="0.8" data-fx="drawy"></div>
+            <div class="tcol">
+              <div class="te" data-cue="2" data-fx="left"><span class="r">(1)</span><span>1.200</span></div>
+              <div class="te" data-cue="2" data-d="0.2" data-fx="left"><span class="r">(5)</span><span>800</span></div>
+              <div class="te sum" data-cue="2" data-d="0.8" data-fx="fade"><span></span><span>2.000</span></div>
+            </div>
+            <div class="tcol">
+              <div class="te" data-cue="2" data-d="0.4" data-fx="right"><span class="r">(3)</span><span>1.200</span></div>
+              <div class="te" data-cue="2" data-d="0.6" data-fx="right"><span class="r">(6)</span><span>800</span></div>
+              <div class="te sum" data-cue="2" data-d="0.8" data-fx="fade"><span></span><span>2.000</span></div>
+            </div>
+          </div>
+          <div class="tres z" data-cue="2" data-d="1.2" data-fx="pop">Endbestand 0 € – ausgeglichen</div>
+        </div>
+        <div class="tacc card" data-cue="0" data-d="0.6" data-fx="zoom">
+          <h4><span class="sl">S</span>Verbindl. gg. Direktion<span class="hl">H</span></h4>
+          <div class="tbody"><div class="hline" data-cue="0" data-d="0.8" data-fx="drawx"></div><div class="vline" data-cue="0" data-d="1.1" data-fx="drawy"></div>
+            <div class="tcol">
+              <div class="te" data-cue="2" data-d="1.4" data-fx="left"><span class="r">(3)</span><span>1.200</span></div>
+              <div class="te" data-cue="2" data-d="1.6" data-fx="left"><span class="r">(4)</span><span>4.800</span></div>
+              <div class="te sum" data-cue="2" data-d="2.0" data-fx="fade"><span></span><span>6.000</span></div>
+            </div>
+            <div class="tcol">
+              <div class="te" data-cue="2" data-d="1.8" data-fx="right"><span class="r">(2)</span><span>6.000</span></div>
+              <div class="te sum" data-cue="2" data-d="2.0" data-fx="fade"><span></span><span>6.000</span></div>
+            </div>
+          </div>
+          <div class="tres z" data-cue="2" data-d="2.3" data-fx="pop">Endbestand 0 € – ausgeglichen</div>
+        </div>
+      </div>
+      <div class="tgrid row2">
+        <div class="tacc card" data-cue="0" data-d="0.9" data-fx="zoom">
+          <h4><span class="sl">S</span>Provisionserlöse<span class="hl">H</span></h4>
+          <div class="tbody" style="min-height:110px"><div class="hline" data-cue="0" data-d="1.1" data-fx="drawx"></div><div class="vline" data-cue="0" data-d="1.4" data-fx="drawy"></div>
+            <div class="tcol"></div>
+            <div class="tcol">
+              <div class="te" data-cue="3" data-fx="right"><span class="r">(1)</span><span>1.200</span></div>
+              <div class="te" data-cue="3" data-d="0.2" data-fx="right"><span class="r">(5)</span><span>800</span></div>
+            </div>
+          </div>
+          <div class="tres g" data-cue="3" data-d="0.5" data-fx="pop">Ertrag 2.000 €</div>
+        </div>
+        <div class="tacc card" data-cue="0" data-d="1.1" data-fx="zoom">
+          <h4><span class="sl">S</span>Provisionsstorno<span class="hl">H</span></h4>
+          <div class="tbody" style="min-height:110px"><div class="hline" data-cue="0" data-d="1.3" data-fx="drawx"></div><div class="vline" data-cue="0" data-d="1.6" data-fx="drawy"></div>
+            <div class="tcol">
+              <div class="te" data-cue="3" data-d="1.4" data-fx="left"><span class="r">(6)</span><span>150</span></div>
+            </div>
+            <div class="tcol"></div>
+          </div>
+          <div class="tres" style="background:var(--red-l);color:var(--red)" data-cue="3" data-d="1.7" data-fx="pop">Aufwand 150 €</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 9 · GEWINN & BILANZ -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left"><div class="num">8</div><h2><small>Ergebnis</small>Gewinn und Bilanz</h2></div>
+    <div class="body">
+      <div class="gb">
+        <div class="guv card" data-cue="0" data-fx="up">
+          <h3>Gewinn- und Verlustrechnung</h3>
+          <div class="row" data-cue="0" data-d="0.3" data-fx="left"><span>Provisionserlöse</span><b class="hl-green"><span data-count="2000">2.000</span> €</b></div>
+          <div class="row" data-cue="0" data-d="1.6" data-fx="left"><span>− Provisionsstorno</span><b class="hl-red"><span data-count="150">150</span> €</b></div>
+          <div class="profit" data-cue="1" data-fx="pop" data-dur="0.7" data-pulse><span>Gewinn</span><span class="v"><span data-count="1850" data-cdur="1.0">1.850</span> €</span></div>
+        </div>
+        <div class="bil card" data-cue="2" data-fx="up">
+          <h3>Vereinfachte Bilanz</h3>
+          <div class="bil-t">
+            <div>
+              <div class="side">AKTIVA</div>
+              <div class="row" data-cue="2" data-d="0.4" data-fx="left"><span>Bank</span><b>1.850 €</b></div>
+              <div class="row" data-cue="2" data-d="0.7" data-fx="left"><span>Forderungen</span><b>0 €</b></div>
+              <div class="row sum" data-cue="3" data-fx="fade"><span>Summe</span><span>1.850 €</span></div>
+            </div>
+            <div>
+              <div class="side" style="color:var(--violet)">PASSIVA</div>
+              <div class="row" data-cue="2" data-d="2.4" data-fx="right"><span>Verbindlichkeiten</span><b>0 €</b></div>
+              <div class="row" data-cue="2" data-d="2.7" data-fx="right"><span style="white-space:nowrap">Eigenkapital (Gewinn)</span><b class="hl-green">1.850 €</b></div>
+              <div class="row sum" data-cue="3" data-fx="fade"><span>Summe</span><span>1.850 €</span></div>
+            </div>
+          </div>
+          <div class="check eq" data-cue="3" data-d="0.4" data-fx="pop" data-pulse>Aktiva 1.850 € = Passiva 1.850 € ✓</div>
+        </div>
+      </div>
+      <div class="note card" data-cue="2" data-d="3.4" data-fx="up" style="margin-top:30px;font-size:30px"><span class="badge b-green">Merke</span><span>Der Gewinn <b class="hl-green">erhöht das Eigenkapital</b> – darum steht er in der Bilanz auf der Passivseite.</span></div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+
+  <!-- 10 · FEHLER & MERKSATZ -->
+  <section class="slide">
+    <div class="head" data-at="0.1" data-fx="left" data-out="2"><div class="num" style="background:var(--red);box-shadow:0 8px 22px rgba(220,47,47,.35)">!</div><h2><small style="color:var(--red)">Fehler-Alarm</small>Typischer Fehler</h2></div>
+    <div class="head" data-cue="2" data-d="0.3" data-fx="left"><div class="num" style="background:var(--amber);box-shadow:0 8px 22px rgba(242,165,22,.35)">★</div><h2><small style="color:#c47d00">Zum Schluss</small>Merksatz</h2></div>
+    <div class="body">
+      <div class="vs" style="margin-top:40px" data-cue="0" data-fx="none" data-out="2">
+        <div class="verdict card" data-cue="0" data-fx="left">
+          <div class="vh"><i><span>✕</span></i>FALSCH</div>
+          <div class="line"><span>Bank</span><span>6.000 €</span></div>
+          <div class="an">an</div>
+          <div class="line wrong" data-on="1"><span>Provisionserlöse</span><span>6.000 €</span></div>
+          <div class="why2">Gewinn wäre um 6.000 € zu hoch!</div>
+          <div class="strike" data-cue="1" data-fx="drawx" data-rot="-1.5"></div>
+        </div>
+        <div class="verdict card ok" data-cue="1" data-d="1.6" data-fx="right">
+          <div class="vh"><i><span>✓</span></i>RICHTIG</div>
+          <div class="line"><span>Bank</span><span>6.000 €</span></div>
+          <div class="an">an</div>
+          <div class="line"><span>Verbindlichkeiten gg. Direktion</span><span>6.000 €</span></div>
+          <div class="why2">Beiträge sind <b class="hl-red">Geld der Direktion</b> – kein Ertrag der Agentur.</div>
+        </div>
+      </div>
+      <div class="merk">
+        <div class="merk-card card" data-cue="2" data-d="0.4" data-fx="up">
+          <div class="mk" data-cue="2" data-d="0.7" data-fx="left"><b class="hl-green">Provision</b><span>= Ertrag der Agentur</span></div>
+          <div class="mk" data-cue="2" data-d="2.2" data-fx="left"><b class="hl-amber">Inkasso</b><span>= Geld des Versicherungsunternehmens</span></div>
+          <div class="mk" data-cue="3" data-fx="left"><b class="hl-blue">Forderung</b><span>= Die Direktion schuldet uns Geld</span></div>
+          <div class="mk" data-cue="3" data-d="2.0" data-fx="left"><b class="hl-violet">Verbindlichkeit</b><span>= Wir schulden der Direktion Geld</span></div>
+        </div>
+        <div class="final" data-cue="4" data-fx="pop" data-pulse>Soll <span>an</span> Haben – beide Seiten gleich hoch!</div>
+      </div>
+    </div>
+    <div class="footer"><span class="logo"><i></i>Agentur Nordlicht</span><span class="bar"><b></b></span></div>
+  </section>
+</div>
+
+<div id="start"><div><b>▶</b>Video starten<small>Leertaste: Pause · ← → Folie wechseln · F: Vollbild</small></div></div>
+<div id="ui">
+  <button id="prev" title="Vorherige Folie">⏮</button><button id="play" title="Abspielen/Pause">▶</button><button id="next" title="Nächste Folie">⏭</button>
+  <input id="seek" type="range" min="0" step="0.01" value="0"><span id="time">0:00</span><button id="fs" title="Vollbild">⛶</button>
+</div>
+<audio id="audio" src="audio/soundtrack.m4a" preload="auto"></audio>
+
+<script src="assets/js/timing.js"></script>
+<script src="assets/js/engine.js"></script>
+<script src="assets/js/player.js"></script>
+</body>
+</html>

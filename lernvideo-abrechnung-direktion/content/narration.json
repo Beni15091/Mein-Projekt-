@@ -1,0 +1,106 @@
+{
+  "title": "Abrechnung mit der Direktion – einfach erklärt",
+  "company": "Versicherungsagentur Nordlicht",
+  "voice": "de_DE-thorsten-high",
+  "slides": [
+    {
+      "id": "titel",
+      "heading": "Titel",
+      "segments": [
+        "Hallo! Heute lernst du die Abrechnung mit der Direktion.",
+        "Ganz einfach, Schritt für Schritt."
+      ]
+    },
+    {
+      "id": "was",
+      "heading": "Was bedeutet Abrechnung mit der Direktion?",
+      "segments": [
+        "Die Agentur Nordlicht vermittelt Versicherungen. Das Versicherungsunternehmen nennen wir: die Direktion.",
+        "Für jeden Vertrag bekommt die Agentur Provision. Das ist ihr Ertrag.",
+        "Kassiert sie Kundenbeiträge, heißt das Inkasso. Dieses Geld gehört der Direktion."
+      ]
+    },
+    {
+      "id": "konten",
+      "heading": "Die wichtigsten Konten",
+      "segments": [
+        "Wir brauchen fünf Konten.",
+        "Bank und Forderungen sind Aktivkonten. Forderung heißt: Die Direktion schuldet uns Geld.",
+        "Verbindlichkeiten sind passiv: Wir schulden ihr Geld.",
+        "Provisionserlöse sind Ertrag, der Storno ist Aufwand.",
+        "Aktiv nimmt im Soll zu, passiv im Haben. Ertrag im Haben, Aufwand im Soll."
+      ]
+    },
+    {
+      "id": "bsp1",
+      "heading": "Beispiel 1: Provision",
+      "segments": [
+        "Beispiel eins: 1.200 € Provision.",
+        "Die Direktion schuldet sie uns. Die Forderung steigt: Soll.",
+        "Und es entsteht ein Ertrag: Haben.",
+        "Der Gewinn steigt, das Vermögen auch."
+      ]
+    },
+    {
+      "id": "bsp2",
+      "heading": "Beispiel 2: Versicherungsbeiträge",
+      "segments": [
+        "Beispiel zwei: Kunden zahlen 6.000 € Beiträge auf unser Konto.",
+        "Die Bank steigt: Soll.",
+        "Aber das Geld gehört der Direktion. Also Verbindlichkeiten im Haben.",
+        "Kein Gewinn! Nur Vermögen und Schulden steigen."
+      ]
+    },
+    {
+      "id": "bsp34",
+      "heading": "Verrechnung und Überweisung",
+      "segments": [
+        "Jetzt wird abgerechnet.",
+        "Unsere Forderung von 1.200 € wird mit der Schuld verrechnet.",
+        "Den Rest, 4.800 €, überweisen wir.",
+        "Der Gewinn bleibt gleich. Die Bilanz wird kürzer."
+      ]
+    },
+    {
+      "id": "bsp56",
+      "heading": "Provision und Storno",
+      "segments": [
+        "Später: weitere 800 € Provision.",
+        "Ein Kunde kündigt. 150 € werden storniert. Wir bekommen nur 650 €.",
+        "Drei Konten in einem Satz: ein zusammengesetzter Buchungssatz.",
+        "Soll und Haben: beide 800 €."
+      ]
+    },
+    {
+      "id": "tkonten",
+      "heading": "T-Konten",
+      "segments": [
+        "Jetzt die T-Konten.",
+        "Auf der Bank bleiben 1.850 €.",
+        "Forderungen und Verbindlichkeiten sind ausgeglichen: null.",
+        "Erlöse 2.000 €, Storno 150 €."
+      ]
+    },
+    {
+      "id": "gewinn",
+      "heading": "Gewinn und Bilanz",
+      "segments": [
+        "Erlöse minus Storno ergibt den Gewinn:",
+        "1.850 €!",
+        "In der Bilanz: links die Bank, rechts das Eigenkapital.",
+        "Beide Seiten sind gleich hoch. So muss es sein."
+      ]
+    },
+    {
+      "id": "fehler",
+      "heading": "Typischer Fehler und Merksatz",
+      "segments": [
+        "Typischer Fehler: Kundenbeiträge als Provisionserlöse buchen.",
+        "Falsch! Das Geld gehört der Direktion. Richtig: Bank an Verbindlichkeiten.",
+        "Merke: Provision ist unser Ertrag. Inkasso ist Geld der Direktion.",
+        "Forderung: Die Direktion schuldet uns. Verbindlichkeit: Wir schulden ihr.",
+        "Und immer: Soll an Haben, beide Seiten gleich hoch!"
+      ]
+    }
+  ]
+}
